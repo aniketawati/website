@@ -1,314 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Aniket Awati - Digital Adventurer</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body>
-    <div class="container">
-      <header class="hero">
-        <div class="glitch" data-text="ANIKET AWATI">ANIKET AWATI</div>
-        <p class="subtitle">
-          Serial Entrepreneur & Engineering Leader 🚀
-        </p>
-        <div class="scroll-indicator">
-          <span>Scroll to discover the chaos</span>
-          <div class="arrow">↓</div>
-        </div>
-      </header>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aniket Awati</title>
+<meta name="description" content="I build things, scale things, and occasionally apologise to things in production.">
+<link rel="canonical" href="https://aniketawati.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Aniket Awati">
+<meta property="og:description" content="I build things, scale things, and occasionally apologise to things in production.">
+<meta property="og:url" content="https://aniketawati.com/">
+<meta property="og:image" content="https://aniketawati.com/images/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><nav class="wrap" aria-label="Main">
+  <a class="me" href="#top">Aniket Awati</a>
+  <ul>
+    <li><a href="#work">Creations</a></li>
+    <li><a href="#museum">Museum</a></li>
+    <li><a href="#human">Human</a></li>
+    <li><a href="#musings">Musings</a></li>
+    <li><a href="#signal">Signal</a></li>
+  </ul>
+</nav></header>
 
-      <nav class="floating-nav">
-        <ul>
-          <li><a href="#about">Human</a></li>
-          <li><a href="#skills">Powers</a></li>
-          <li><a href="#projects">Creations</a></li>
-          <li><a href="blog.html">Musings</a></li>
-          <li><a href="#contact">Signal</a></li>
-        </ul>
-      </nav>
+<main id="top">
+<section class="hero wrap">
+  <h1 id="name" data-text="Aniket Awati">Aniket Awati</h1>
+  <div>
+    <p class="say">I build things, scale things, and occasionally apologise to things in production.</p>
+    <p class="now">VP of Engineering at Zeotap by day. Serial entrepreneur the rest of the time, which is a fancy way of saying I keep starting things and hoping they don't break.</p>
+  </div>
+</section>
 
-      <section id="about" class="section">
-        <h2>The Human Behind The Screen</h2>
-        <div class="about-content">
-          <div class="about-text">
-            <p>
-              👋 Hello there, digital explorer! I'm Aniket Awati, someone who's
-              been accidentally turning caffeine into code since late 2000s (and
-              occasionally into companies with interesting products).
-            </p>
+<section class="wrap tail" id="work">
+  <h2>Things I've Built (Some Still Running)</h2>
+  <div class="work">
+    <article class="big">
+      <img src="images/yaaf.jpg" width="1280" height="800" alt="yaaf homepage, showing an AI agent waiting for a person to approve a GitHub issue">
+      <div class="txt">
+        <h3>yaaf</h3>
+        <p>Yet Another Agent Framework. Puts AI agents inside your product, Slack or Teams, on any lab's models, and makes them ask before doing anything you'd have to explain to your boss.</p>
+        <p>If the name rings a bell, there's a YAAG in the museum. Yes, I've done this twice.</p>
+        <div class="go"><a class="btn" href="https://yaaf.ai/">Visit yaaf</a><a href="https://github.com/kimayatech/yaaf">Read the code</a></div>
+      </div>
+    </article>
+    <article>
+      <img src="images/streamwiz.jpg" width="1280" height="800" alt="StreamWiz homepage, headlined The Pub/Sub API, up to 90% cheaper, faster under load">
+      <div class="txt">
+        <h3>StreamWiz</h3>
+        <p>Speaks the Google Cloud Pub/Sub API from inside your own GCP project, at up to 90% less cost. Change one endpoint, keep your code, and open the cloud bill without sitting down first.</p>
+        <div class="go"><a class="btn" href="https://streamwiz.dev/">Visit StreamWiz</a><a href="https://github.com/kimayatech/streamwiz-benchmarks">Check the benchmarks</a></div>
+      </div>
+    </article>
+    <article>
+      <img src="images/pagerules.jpg" width="1280" height="800" alt="PageRules homepage, headlined Centralized Traffic Rules for Modern Infrastructure">
+      <div class="txt">
+        <h3>PageRules</h3>
+        <p>Redirects, headers and caching rules for all your infrastructure, managed in one place. Because nobody's last words were "I wish I'd edited more YAML."</p>
+        <div class="go"><a class="btn" href="https://pagerules.io/">Visit PageRules</a></div>
+      </div>
+    </article>
+  </div>
+</section>
 
-            <p>
-              🚀 Currently VP of Engineering at Zeotap, where I pretend to
-              understand petabytes of data while frantically Googling "why is
-              everything on fire?" Previously founded AppSurfer, which got
-              acqui-hired by Media.net after we built Android app streaming.
-              Turns out we were just early to the party – Google eventually did
-              it better with Instant Apps.
-            </p>
+<section class="museum band" id="museum"><div class="wrap">
+  <h2>The Museum</h2>
+  <p class="lede">Earlier works, preserved for posterity. Please don't tap the glass. Most of it expects a Nokia.</p>
+  <ul class="hang">
+    <li>
+      <svg viewBox="0 0 200 150" role="img" aria-label="A phone streaming out of a cloud"><path d="M30 92a24 24 0 0 1 4-47 34 34 0 0 1 64-8 27 27 0 0 1 22 55z" fill="#34345c"/><rect x="92" y="36" width="58" height="98" rx="9" fill="#e9edf5"/><rect x="98" y="46" width="46" height="74" fill="#0f0f23"/><path d="M113 68l20 15-20 15z" fill="#f59e0b"/><circle cx="121" cy="127" r="3.5" fill="#34345c"/></svg>
+      <div class="plate"><h3>AppSurfer</h3><small>2011 to 2016</small><p>Streamed Android apps before Google launched Instant Apps. Google has since shut theirs down too, so we're calling it a draw. Media.net acqui-hired us.</p><a href="blog/appsurfer-bids-adieu.html">Read the farewell</a></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 200 150" role="img" aria-label="A television with a phone as its joystick"><rect x="22" y="20" width="126" height="80" rx="5" fill="#34345c"/><rect x="28" y="26" width="114" height="68" fill="#14142b"/><path d="M28 80l30-26 24 18 22-30 38 38v14H28z" fill="#f59e0b"/><circle cx="122" cy="42" r="7" fill="#e9edf5"/><path d="M70 100h30l6 16H64z" fill="#34345c"/><g transform="rotate(-24 150 108)"><rect x="112" y="90" width="74" height="38" rx="7" fill="#e9edf5"/><circle cx="130" cy="109" r="9" fill="#34345c"/><circle cx="166" cy="103" r="5" fill="#f59e0b"/><circle cx="173" cy="115" r="5" fill="#f59e0b"/></g></svg>
+      <div class="plate"><h3>Twist</h3><small>2015</small><p>A smart TV gaming stick that used your phone as the joystick. Your phone had all those sensors, and they were bored. Now retired. The boring controller, annoyingly, is not.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 200 150" role="img" aria-label="API documentation writing itself"><path d="M58 16h62l26 26v94H58z" fill="#e9edf5"/><path d="M120 16l26 26h-26z" fill="#aab4c8"/><rect x="70" y="36" width="34" height="12" rx="2" fill="#f59e0b"/><g fill="#34345c"><rect x="70" y="58" width="62" height="6"/><rect x="70" y="71" width="50" height="6"/><rect x="70" y="102" width="62" height="6"/><rect x="70" y="115" width="38" height="6"/></g><rect x="70" y="85" width="26" height="10" rx="2" fill="#f59e0b"/></svg>
+      <div class="plate"><h3>YAAG</h3><small>2015, still on display</small><p>Yet Another ApiDoc Generator, for Go. Writes your API docs by watching your API, because writing them yourself is for people who enjoy pain.</p><a href="https://github.com/betacraft/yaag">See it on GitHub</a></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 200 150" role="img" aria-label="A half-finished Sudoku grid"><rect x="44" y="19" width="112" height="112" fill="#e9edf5"/><path d="M44 56.300h112M44 93.700h112M81.300 19v112M118.700 19v112" stroke="#14142b" stroke-width="3"/><rect x="82.800" y="57.800" width="34.400" height="34.400" fill="#f59e0b"/><g font-family="Space Grotesk,sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#14142b"><text x="62.500" y="46">4</text><text x="137.500" y="46">7</text><text x="100" y="84">?</text><text x="62.500" y="121">9</text><text x="100" y="121">2</text></g></svg>
+      <div class="plate"><h3>Sudoku</h3><small>2010</small><p>My Nokia Ovi Store debut. 200,000+ downloads proved that people really, really love filling in small boxes.</p><a href="https://github.com/aniketawati/sudoku-solver">See the solver</a></div>
+    </li>
+  </ul>
+</div></section>
 
-            <p>
-              🎯 Serial entrepreneur is a fancy way of saying "person who keeps
-              starting things and hoping they don't break." My track record
-              includes scaling from 0 to billions of ad impressions per day,
-              which sounds impressive until you realize most of that was just
-              being really good at breaking things in production.
-            </p>
-
-            <div class="fun-facts">
-              <h3>Things I've Actually Done:</h3>
-              <ul>
-                <li>
-                  🏗️ Built Android virtualization before it was mainstream
-                </li>
-                <li>
-                  📱 Created smartphone-as-joystick tech (Twist gaming stick)
-                </li>
-                <li>
-                  🎮 Made a Sudoku game with hundreds of thousands of downloads
-                  (humble beginnings!)
-                </li>
-                <li>🎯 A bunch of side hustles</li>
-              </ul>
-
-              <h3>When I'm Not Coding:</h3>
-              <ul>
-                <li>
-                  📚 Obsessed with epic fantasy (LoTR, ASOIAF, Wheel of Time)
-                </li>
-                <li>🏏 Cricket enthusiast (the sport, not the insect)</li>
-                <li>
-                  🎬 Binge-watching anything with dragons or complicated plots
-                </li>
-                <li>
-                  🇬🇧 Devoted to British humor - Monty Python, Blackadder, and
-                  the art of dry wit
-                </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="skills" class="section">
-        <h2>My Digital Superpowers</h2>
-        <div class="skills-grid">
-          <div class="skill-card">
-            <div class="skill-icon">💻</div>
-            <h3>Code Sorcery</h3>
-            <p>
-              Fluent in Go, Java, and the ancient arts of Android. Can make
-              Node.js handle billions of requests without breaking a sweat.
-            </p>
-            <div class="skill-tags">
-              <span>Go</span>
-              <span>Java</span>
-              <span>Node.js</span>
-              <span>Android</span>
-              <span>C++</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-icon">🎨</div>
-            <h3>Pixel Pushing</h3>
-            <p>
-              Making things look pretty on screens of all sizes. I fight with
-              CSS Grid and usually win.
-            </p>
-            <div class="skill-tags">
-              <span>UI/UX</span>
-              <span>Figma</span>
-              <span>CSS</span>
-              <span>Design</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-icon">🔧</div>
-            <h3>Infrastructure Wizardry</h3>
-            <p>
-              Architecting systems that handle massive scale data and billions
-              of requests. GCP, Kubernetes, BigTable, BigQuery – the whole
-              shebang.
-            </p>
-            <div class="skill-tags">
-              <span>GCP</span>
-              <span>Kubernetes</span>
-              <span>BigTable</span>
-              <span>Microservices</span>
-              <span>BigQuery</span>
-            </div>
-          </div>
-
-          <div class="skill-card">
-            <div class="skill-icon">🧠</div>
-            <h3>Team & Product Leadership</h3>
-            <p>
-              From 0 to dozens of engineers, seed to acquisition, MVP to
-              enterprise. Scaling teams, products, and sanity simultaneously.
-            </p>
-            <div class="skill-tags">
-              <span>Team Building</span>
-              <span>Product Strategy</span>
-              <span>Scaling</span>
-              <span>Entrepreneurship</span>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section">
-        <h2>Things I've Built (That Actually Work)</h2>
-        <div class="projects-grid">
-          <div class="project-card">
-            <div class="project-image">🚀</div>
-            <h3>PageRules.io</h3>
-            <p>
-              Centralized traffic management for modern infrastructure. Because
-              manually editing YAML files in 2025 is so last decade.
-            </p>
-            <div class="project-tech">
-              GCP • Kubernetes • Lua • High-Performance Magic
-            </div>
-            <div class="project-links">
-              <a href="https://pagerules.io/" class="btn">Visit Site</a>
-              <a href="https://pagerules.io/" class="btn btn-outline"
-                >Learn More</a
-              >
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">📱</div>
-            <h3>AppSurfer (Acquired)</h3>
-            <p>
-              Android app streaming before Google made it cool. We literally
-              invented the tech that became Instant Apps. Not bragging, just
-              facts.
-            </p>
-            <div class="project-tech">Android • VNC • WebRTC • Time Travel</div>
-            <div class="project-links">
-              <a href="https://appsurfer.com" class="btn">Visit Site</a>
-              <a href="https://github.com/aniketawati" class="btn btn-outline"
-                >GitHub</a
-              >
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">🎮</div>
-            <h3>Twist Gaming</h3>
-            <p>
-              Smart TV gaming stick with smartphone-as-joystick tech. Because
-              why use a boring controller when your phone has all those sensors?
-            </p>
-            <div class="project-tech">Android TV • Sensors • Innovation</div>
-            <div class="project-links">
-              <a href="#" class="btn">Archived</a>
-              <a href="https://github.com/aniketawati" class="btn btn-outline"
-                >More Projects</a
-              >
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">🔧</div>
-            <h3>YAAG</h3>
-            <p>
-              Yet Another ApiDoc Generator for Golang. Because writing API
-              documentation manually is for people who enjoy pain.
-            </p>
-            <div class="project-tech">
-              Go • Documentation • Developer Happiness
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/betacraft/yaag" class="btn"
-                >GitHub Repo</a
-              >
-              <a
-                href="https://github.com/betacraft/yaag"
-                class="btn btn-outline"
-                >Open Source</a
-              >
-            </div>
-          </div>
-
-          <div class="project-card">
-            <div class="project-image">🎲</div>
-            <h3>Sudoku (200k+ Downloads)</h3>
-            <p>
-              My humble Nokia Ovi Store debut. 200k+ downloads proved that
-              people really, really love number puzzles.
-            </p>
-            <div class="project-tech">J2ME • Nokia Ovi • Nostalgia</div>
-            <div class="project-links">
-              <a href="https://github.com/aniketawati/sudoku-solver" class="btn"
-                >GitHub Repo</a
-              >
-              <a href="https://github.com/aniketawati" class="btn btn-outline"
-                >All Projects</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section id="contact" class="section">
-        <h2>Let's Create Something Ridiculous Together</h2>
-        <div class="contact-content">
-          <p>
-            Got a wild idea? Need someone to turn your napkin sketches into
-            digital reality? Or just want to argue about whether tabs or spaces
-            are superior? (It's spaces, fight me.)
-          </p>
-
-          <div class="contact-methods">
-            <a href="mailto:an.aaasss@gmail.com" class="contact-card">
-              <div class="contact-icon">📧</div>
-              <h3>Email Me</h3>
-              <p>an.aaasss at gmail dot com</p>
-              <small>I actually check this</small>
-            </a>
-
-            <a href="https://linkedin.com/in/aniketawati" class="contact-card">
-              <div class="contact-icon">💼</div>
-              <h3>LinkedIn</h3>
-              <p>Professional Networking</p>
-              <small>Where I pretend to be serious</small>
-            </a>
-
-            <a href="https://github.com/aniketawati" class="contact-card">
-              <div class="contact-icon">🐙</div>
-              <h3>GitHub</h3>
-              <p>Code Repository</p>
-              <small>Arctic Code Vault Contributor & Pull Shark 3x</small>
-            </a>
-
-            <a href="https://twitter.com/aniketawati" class="contact-card">
-              <div class="contact-icon">🐦</div>
-              <h3>Twitter/X</h3>
-              <p>Random Thoughts</p>
-              <small>Where I tweet into the void</small>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <footer class="footer">
-        <p>© <span id="year">2026</span> Aniket Awati. Made with ☕ and mild existential dread.</p>
-        <p>
-          This website is 100% organic, gluten-free, and contains no artificial
-          preservatives.
-        </p>
-      </footer>
+<section class="band wrap" id="human">
+  <h2>The Human Behind the Screen</h2>
+  <div class="human">
+    <div class="story">
+      <p>I've been accidentally turning caffeine into code since the late 2000s, and occasionally into companies.</p>
+      <p>At Zeotap I pretend to understand petabytes of data while frantically searching for "why is everything on fire". Before that I spent five years at Media.net, who picked up my startup AppSurfer and, as part of the deal, me.</p>
+      <p>Along the way I've helped scale systems from zero to billions of ad impressions a day. That sounds impressive until you realise how much of it was getting really good at breaking things in production.</p>
     </div>
+    <div>
+      <h3>When I'm not coding</h3>
+      <ul>
+        <li>Epic fantasy: LoTR, ASOIAF and The Wheel of Time. I have opinions, and they have appendices.</li>
+        <li>Cricket. The sport, not the insect.</li>
+        <li>Anything with dragons or a needlessly complicated plot.</li>
+        <li>Monty Python, Blackadder and the general art of dry wit.</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-    <script src="script.js"></script>
-  </body>
+<section class="wrap tail" id="skills">
+  <h2>Things I'm Allowed Near in Production</h2>
+  <dl class="near">
+    <div><dt>Code</dt><dd><b>Go, Java, Node.js, Android and some C++.</b> I've made Node.js handle billions of requests. It sweated a bit.</dd></div>
+    <div><dt>Infrastructure</dt><dd><b>GCP, Kubernetes, BigTable and BigQuery.</b> Large data, many requests, and a cloud bill I take personally.</dd></div>
+    <div><dt>Teams and products</dt><dd><b>Zero to dozens of engineers, seed to acquisition, MVP to enterprise.</b> Scaling teams, products and sanity, usually two at a time.</dd></div>
+    <div><dt>Pixels, supervised</dt><dd><b>UI, Figma and CSS.</b> I fight with CSS Grid and usually win.</dd></div>
+  </dl>
+</section>
+
+<section class="wrap tail" id="musings">
+  <h2>Musings</h2>
+  <ul class="posts">
+    <li><a href="blog/zero-to-prod-in-60-days.html"><b>Zero to Prod in 60 Days</b><time datetime="2026-06-01">1 June 2026</time><span>Could AI tooling build a real, complex SaaS from scratch, not a toy? It could. Four early decisions made it work.</span></a></li>
+    <li><a href="blog/extracting-llm-reasoning.html"><b>Can You Extract an LLM's Reasoning Into a Tiny Probabilistic Program?</b><time datetime="2026-03-24">24 March 2026</time></a></li>
+    <li><a href="blog/appsurfer-bids-adieu.html"><b>AppSurfer Bids Adieu</b><time datetime="2016-06-01">1 June 2016</time></a></li>
+    <li><a href="blog/easytags.html"><b>EasyTags: Stop Hand-Writing Go Struct Tags</b><time datetime="2015-02-21">21 February 2015</time></a></li>
+    <li><a href="blog/yaag.html"><b>YAAG: API Docs for Go Without Writing a Single Comment</b><time datetime="2015-01-23">23 January 2015</time></a></li>
+  </ul>
+  <p class="more"><a href="blog.html">All musings, with summaries</a></p>
+</section>
+
+<section class="hi band" id="signal"><div class="wrap">
+  <div>
+    <h2>Let's Create Something Ridiculous Together</h2>
+    <p>Got a wild idea, or a napkin sketch that deserves better? Or just want to argue about tabs and spaces? (It's spaces. Fight me.)</p>
+  </div>
+  <ul>
+    <li><a href="mailto:an.aaasss@gmail.com">an.aaasss@gmail.com</a><span>I actually check this</span></li>
+    <li><a href="https://linkedin.com/in/aniketawati">LinkedIn</a><span>Where I pretend to be serious</span></li>
+    <li><a href="https://github.com/aniketawati">GitHub</a><span>Where the evidence is</span></li>
+    <li><a href="https://twitter.com/aniketawati">X</a><span>Where I shout into the void</span></li>
+  </ul>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <p>© <span id="year">2027</span> Aniket Awati. Made with coffee and mild existential dread.</p>
+  <p>100% organic, gluten-free, no artificial preservatives.</p>
+</div></footer>
+<div id="egg" role="status" hidden>You found the secret. Your prize is this sentence.</div>
+
+<script src="script.js"></script>
+</body>
 </html>
